@@ -33,3 +33,9 @@ Spotkanie 4
     * Wydajność?
     * Jak szybko można stawiać kontenery? Szybkość wykonania usecase.
     * ISSUES!!!!!!
+
+Spotkanie 5
+* Na nastepne spotkanie:
+    * demo dzialania(dzialajace)
+    * dokumentacja(szkic architektury,use casy,co projekt robi,jakie technologie zostaly wybrane,w jaki sposob ten projekt jest testowany,testy selenium powinny byc zautomatyzowane,testy wydajnosci)
+    * 
