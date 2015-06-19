@@ -17,3 +17,8 @@ Klasa pośredniczy pomiędzy LibvirtControllerem i LibVirtConnector. Zajmuje si�
 ### LibvirtConnector
 
 Klasa odpowiada za komunikację z serwerem Libvirt. Jest ona odpowiedzialna za wysyłanie zapytań do serwera i odczyt ich wyników. 
+
+### DomainXMLBuilder
+
+Klasa odpowiedzialna za tworzenie plików xml na podstawie podanych danych. Są one przekazywane w trakcie komunikacji z libvirt który na ich podstawie jest w stanie stworzyć maszynę wirtualną.
+
